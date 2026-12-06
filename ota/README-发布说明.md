@@ -4,14 +4,14 @@
 |---|---|
 | 版本 | `20261206.2` |
 | 通道 | `stable` |
-| 发布时间 | 2026-12-06 17:59:54 |
+| 发布时间 | 2026-12-06 18:03:41 |
 | 游戏版本 | MCOC 52.x |
 | 客户端 | latest=`1.0.0`  min=`1.0.0` |
 | 发布目标 | github, oss |
 
 ## 变更点
 
-冒烟测试版：修 autocrlf 导致的 sha256 不一致；带客户端整包
+冒烟测试版：修 autocrlf sha256；带客户端整包 + client_paths
 
 ## sha256 清单
 
@@ -19,7 +19,7 @@
 |---|---|---|
 | ota/ui.json | 22131 | `418a7a960f38d393781c0cbd104ca0d6156a9082525257d678b2444e36f379ce` |
 | ota/anchors/ (目录摘要) | 16 个文件 | `02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f` |
-| ota/manifest.json | 8191 | `c2d6e12f83355c4b29bd19bead914771ea8feb135271ad6988c0782e53659346` |
+| ota/manifest.json | 8333 | `3c1d21a9d363d09117b3991a6e6149294791dd88f00715bc53c9b7026cff25ba` |
 | ota/dist/zhuanan-client-20261206.2.zip | 39062117 | `0db1cc495f71b53b4108b7a6371f4aad16f850a4c7e6c3b1454d492de7078423` |
 
 ## 锚点文件明细

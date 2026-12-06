@@ -1,9 +1,9 @@
 {
     "schema":  "zhuanan-ota/2",
     "channel":  "stable",
-    "released_at":  "2026-12-06T17:59:54+08:00",
+    "released_at":  "2026-12-06T18:03:41+08:00",
     "game_version":  "MCOC 52.x",
-    "announce":  "冒烟测试版：修 autocrlf 导致的 sha256 不一致；带客户端整包",
+    "announce":  "冒烟测试版：修 autocrlf sha256；带客户端整包 + client_paths",
     "assets":  {
                    "ui":  {
                               "version":  "20261206.2",
@@ -102,11 +102,14 @@
                 "min_client":  "1.0.0",
                 "latest_client":  "1.0.0",
                 "client_sha256":  "0db1cc495f71b53b4108b7a6371f4aad16f850a4c7e6c3b1454d492de7078423",
+                "client_paths":  [
+                                     "ota/dist/zhuanan-client-20261206.2.zip"
+                                 ],
                 "client_urls":  [
                                     "https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip",
                                     "https://ghfast.top/https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip"
                                 ],
-                "notes":  "冒烟测试版：修 autocrlf 导致的 sha256 不一致；带客户端整包"
+                "notes":  "冒烟测试版：修 autocrlf sha256；带客户端整包 + client_paths"
             },
     "publish":  {
                     "targets":  [
