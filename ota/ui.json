@@ -59,7 +59,7 @@
         0.55
       ],
       "thr": 0.8,
-      "scale": 4,
+      "scale": 8,
       "calibrated": true,
       "src": "live14_hub_scroll1.png",
       "note": "战斗页『多元宇宙竞技场』卡片缩略图；卡片随滑动左右移动，ROI 放宽到横条，用 tap_anchor 点它中心"
@@ -73,7 +73,7 @@
         0.14
       ],
       "thr": 0.82,
-      "scale": 4,
+      "scale": 8,
       "calibrated": true,
       "src": "live15_arena.png",
       "note": "竞技场页顶部两个页签『多元宇宙竞技场 / 已结束竞技场』"
@@ -115,7 +115,7 @@
         0.6
       ],
       "thr": 0.8,
-      "scale": 4,
+      "scale": 8,
       "calibrated": true,
       "src": "live25_cont.png",
       "note": "战斗加载闪屏（漫威:超级争霸战 油画）"
@@ -143,7 +143,7 @@
         0.12
       ],
       "thr": 0.8,
-      "scale": 4,
+      "scale": 8,
       "calibrated": true,
       "src": "real_result_WIN_122622.png",
       "note": "结算页我方血条（满血段）。胜负判定用亮度比较，见 combat.py"
@@ -157,7 +157,7 @@
         0.16
       ],
       "thr": 0.8,
-      "scale": 4,
+      "scale": 8,
       "calibrated": true,
       "src": "cf19.png",
       "note": "对局统计结算页底部按钮条（查看匹配/继续）——胜/负都会出现，胜负需另辨"
@@ -179,7 +179,7 @@
         0.15
       ],
       "thr": 0.8,
-      "scale": 4,
+      "scale": 8,
       "calibrated": true,
       "src": "now4.png",
       "note": "系列赛总结算页底部『继续』（3v3 系列，和单场统计页 defeat 不同）"
@@ -221,7 +221,7 @@
         0.15
       ],
       "thr": 0.8,
-      "scale": 4,
+      "scale": 8,
       "calibrated": true,
       "src": "stuck_now.png",
       "note": "单场战斗结果/奖励页底部按钮条（查看匹配/继续）"
@@ -239,6 +239,172 @@
       "calibrated": true,
       "src": "last.png",
       "note": "战斗 HUD 右下攻击条；与 fight_hud(顶部暂停键) 互为备份——暂停键会变绿导致 0.43 失效"
+    },
+    "claim_btn": {
+      "file": "claim_btn.png",
+      "roi": [
+        0.36,
+        0.46,
+        0.25,
+        0.16
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live02_after_tap.png",
+      "note": "每日日历/奖励弹窗的绿色「领取」按钮"
+    },
+    "loading_next": {
+      "file": "loading_next.png",
+      "roi": [
+        0.15,
+        0.48,
+        0.72,
+        0.18
+      ],
+      "thr": 0.8,
+      "scale": 8,
+      "calibrated": true,
+      "src": "real_result_win_192811.png",
+      "note": "系列赛中途换人的『加载中…』过场页（有系别优势提示条）——RESULT 判定必须排除它"
+    },
+    "ko_overlay": {
+      "file": "ko_overlay.png",
+      "roi": [
+        0.3,
+        0.1,
+        0.35,
+        0.4
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "real_result_timeout_194800.png",
+      "note": "K.O. 大字"
+    },
+    "btn_skip": {
+      "file": "btn_skip.png",
+      "roi": [
+        0.36,
+        0.76,
+        0.28,
+        0.16
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "real_result_timeout_194800.png",
+      "note": "K.O. 后的绿色『跳过』按钮"
+    },
+    "claim_all": {
+      "file": "claim_btn.png",
+      "roi": [
+        0.36,
+        0.46,
+        0.25,
+        0.16
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": false,
+      "note": "占位：全部领取（暂复用 claim 模板，待标定）"
+    },
+    "tap_to_claim": {
+      "file": "claim_btn.png",
+      "roi": [
+        0.36,
+        0.46,
+        0.25,
+        0.16
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": false,
+      "note": "占位：点击领取（暂复用 claim 模板，待标定）"
+    },
+    "btn_reroll_opponent": {
+      "file": "btn_reroll_opponent.png",
+      "roi": [
+        0.42,
+        0.72,
+        0.35,
+        0.24
+      ],
+      "thr": 0.78,
+      "scale": 4,
+      "calibrated": true,
+      "src": "ref_units_2608.png",
+      "note": "【禁止点击】寻找新的对手（花 5 星币）"
+    },
+    "gem_icon": {
+      "file": "gem_icon.png",
+      "roi": [
+        0.47,
+        0.78,
+        0.16,
+        0.16
+      ],
+      "thr": 0.78,
+      "scale": 4,
+      "calibrated": true,
+      "src": "ref_units_2608.png",
+      "note": "通用宝石/星币图标（出现即花费上下文）"
+    },
+    "btn_continue_series": {
+      "file": "btn_continue_series.png",
+      "roi": [
+        0.63,
+        0.71,
+        0.33,
+        0.25
+      ],
+      "thr": 0.78,
+      "scale": 4,
+      "calibrated": true,
+      "src": "ref_units_2608.png",
+      "note": "系列赛-选择对手页的『继续』"
+    },
+    "claim_btn_achieve": {
+      "file": "claim_btn_achieve.png",
+      "roi": [
+        0.52,
+        0.42,
+        0.26,
+        0.2
+      ],
+      "thr": 0.78,
+      "scale": 4,
+      "calibrated": true,
+      "src": "ref_series_achieve_claim.png",
+      "note": "系列赛-成就页的绿色『领取』（免费，命中就点）"
+    },
+    "arrow_up": {
+      "file": "arrow_up.png",
+      "roi": [
+        0.38,
+        0.44,
+        0.12,
+        0.2
+      ],
+      "thr": 0.78,
+      "scale": 4,
+      "calibrated": true,
+      "src": "ref_lineup_class_arrows.png",
+      "note": "阵容页我方行『绿色向上箭头』= 克制对手"
+    },
+    "arrow_down": {
+      "file": "arrow_down.png",
+      "roi": [
+        0.54,
+        0.44,
+        0.12,
+        0.2
+      ],
+      "thr": 0.78,
+      "scale": 4,
+      "calibrated": true,
+      "src": "ref_lineup_class_arrows.png",
+      "note": "阵容页『红色向下箭头』= 被对手克制"
     }
   },
   "states": {
@@ -281,7 +447,8 @@
     },
     "LOADING": {
       "anchors": [
-        "loading_splash"
+        "loading_splash",
+        "loading_next"
       ],
       "min": 1
     },
@@ -325,6 +492,12 @@
     "POPUP": {
       "anchors": [
         "popup_close"
+      ],
+      "min": 1
+    },
+    "LOADING_NEXT": {
+      "anchors": [
+        "loading_next"
       ],
       "min": 1
     }
@@ -417,6 +590,14 @@
     "reward_continue": [
       0.555,
       0.925
+    ],
+    "btn_skip": [
+      0.49,
+      0.845
+    ],
+    "btn_continue_series": [
+      0.785,
+      0.835
     ]
   },
   "combat": {
@@ -463,12 +644,12 @@
     "check_state_every_ms": 1400,
     "max_seconds": 220,
     "damage_probe_note": "攻击点从 (0.60,0.62) 改为 (0.78,0.55)：第一次真机实测在 0.60 左中位置点击 0 伤害（结算显示 有效攻击 0、受到攻击 104）",
-    "attack_mode": "input_swipe",
+    "attack_mode": "swipe",
     "attack_swipe_to": [
       0.75,
       0.55
     ],
-    "attack_swipe_ms": 120,
+    "attack_swipe_ms": 110,
     "probe_20261206": {
       "tap_enemy_body": 0.019,
       "tap_midright": -0.012,
@@ -562,8 +743,9 @@
       }
     ],
     "sp_cycle": [
-      "sp1",
-      "sp2"
+      "sp3",
+      "sp2",
+      "sp1"
     ],
     "sp_every_combos": 1,
     "check_every_combos": 2,
@@ -583,10 +765,10 @@
     "combo_tail_ms": 200,
     "burst_seconds": 20,
     "no_move": true,
-    "attack_interval_ms": 200,
+    "attack_interval_ms": 120,
     "escalate_after_s": 60,
-    "hits_per_burst": 16,
-    "burst_step_every": 3,
+    "hits_per_burst": 18,
+    "burst_step_every": 6,
     "burst_step": [
       0.45,
       0.55,
@@ -595,148 +777,41 @@
       120
     ],
     "no_block": true,
-    "sp_every_bursts": 2,
+    "sp_every_bursts": 1,
     "burst_len_s": 12,
-    "fight_target_s": 60,
-    "escalate_at_s": 30,
+    "fight_target_s": 15,
+    "escalate_at_s": 25,
     "escalate_to": {
-      "attack_interval_ms": 160,
+      "attack_interval_ms": 90,
       "sp_every_bursts": 1
     },
-    "rhythm": [
-      {
-        "press": [
-          0.5,
-          0.55,
-          100
-        ],
-        "gap": 110
-      },
-      {
-        "press": [
-          0.5,
-          0.55,
-          100
-        ],
-        "gap": 110
-      },
-      {
-        "press": [
-          0.5,
-          0.55,
-          100
-        ],
-        "gap": 110
-      },
-      {
-        "press": [
-          0.5,
-          0.55,
-          400
-        ],
-        "gap": 130
-      },
-      {
-        "swipe": [
-          [
-            0.45,
-            0.55
-          ],
-          [
-            0.52,
-            0.55
-          ],
-          120
-        ],
-        "gap": 90
-      },
-      {
-        "press": [
-          0.5,
-          0.55,
-          100
-        ],
-        "gap": 110
-      },
-      {
-        "press": [
-          0.5,
-          0.55,
-          400
-        ],
-        "gap": 130
-      },
-      {
-        "swipe": [
-          [
-            0.45,
-            0.55
-          ],
-          [
-            0.52,
-            0.55
-          ],
-          120
-        ],
-        "gap": 90
-      },
-      {
-        "press": [
-          0.5,
-          0.55,
-          100
-        ],
-        "gap": 110
-      },
-      {
-        "press": [
-          0.5,
-          0.55,
-          400
-        ],
-        "gap": 130
-      },
-      {
-        "swipe": [
-          [
-            0.45,
-            0.55
-          ],
-          [
-            0.52,
-            0.55
-          ],
-          120
-        ],
-        "gap": 90
-      }
+    "sp_first_at_s": 3,
+    "fast_chain": true,
+    "sp_in_script": true,
+    "auto_claim": true,
+    "sp_tail": [
+      "sp3",
+      "sp2"
     ],
-    "sp_first_at_s": 6,
-    "fast_chain": true
+    "fast_restart": true,
+    "claim_retry_max": 5,
+    "sp_tail_every": 2
   },
   "flows": {
     "home_to_menu": [
       {
-        "log": "主页 → 战斗!页签"
-      },
-      {
         "tap": "tab_fight"
-      },
-      {
-        "sleep": 1700
       },
       {
         "wait": {
           "anchor": "arena_menu_title",
           "timeout": 6,
+          "poll": 0.25,
           "fatal": false
         }
       }
     ],
     "menu_to_list": [
-      {
-        "log": "战斗页 → 滑到『多元宇宙竞技场』卡片（位置会变，先按锚点判定）"
-      },
       {
         "if": {
           "anchor": "arena_entry",
@@ -757,131 +832,96 @@
               }
             },
             {
-              "sleep": 1000
-            },
-            {
-              "if": {
+              "wait": {
                 "anchor": "arena_entry",
-                "then": [],
-                "else": [
-                  {
-                    "swipe": {
-                      "from": [
-                        0.78,
-                        0.45
-                      ],
-                      "to": [
-                        0.18,
-                        0.45
-                      ],
-                      "ms": 260,
-                      "steps": 8
-                    }
-                  },
-                  {
-                    "sleep": 1000
-                  }
-                ]
+                "timeout": 4,
+                "poll": 0.25,
+                "fatal": false
               }
             }
           ]
         }
       },
       {
-        "tap_anchor": "arena_entry"
-      },
-      {
-        "sleep": 2000
+        "tap_anchor": "arena_entry",
+        "optional": true
       },
       {
         "wait": {
           "anchor": "arena_list_tabs",
           "timeout": 8,
+          "poll": 0.25,
           "fatal": false
         }
       }
     ],
     "list_to_team": [
       {
-        "log": "竞技场列表 → 优先选 456 星场（找色判星级）"
-      },
-      {
         "tap_best_arena": true
-      },
-      {
-        "sleep": 2600
       },
       {
         "wait": {
           "anchor": "champ_select_btn",
           "timeout": 8,
+          "poll": 0.25,
           "fatal": false
         }
       }
     ],
     "team_to_series": [
       {
-        "log": "编辑队伍 → 寻找对手"
-      },
-      {
         "tap": "find_match"
-      },
-      {
-        "sleep": 2800
       },
       {
         "wait": {
           "anchor": "series_header",
           "timeout": 10,
+          "poll": 0.25,
           "fatal": false
         }
       }
     ],
     "series_to_fight": [
       {
-        "log": "选对手 → 继续 → 阵容页 → 再继续 → 等战斗"
-      },
-      {
         "tap": "opponent_1"
       },
       {
-        "sleep": 1000
-      },
-      {
-        "tap": "series_continue"
-      },
-      {
-        "sleep": 2200
-      },
-      {
-        "tap": "series_continue"
-      },
-      {
-        "sleep": 1600
+        "tap_when": [
+          "btn_continue_series",
+          "series_header",
+          8
+        ]
       },
       {
         "wait": {
-          "anchor": "loading_splash",
-          "timeout": 20,
+          "anchor": "lineup",
+          "timeout": 8,
+          "poll": 0.25,
           "fatal": false
         }
       },
       {
-        "sleep": 6000
+        "tap_when": [
+          "lineup_continue",
+          "lineup",
+          6
+        ]
+      },
+      {
+        "wait": {
+          "anchor": "fight_hud",
+          "timeout": 20,
+          "poll": 0.25,
+          "fatal": false
+        }
       }
     ],
     "after_win": [
-      {
-        "log": "胜利 → 立刻继续（快链，不 sleep）"
-      },
       {
         "tap": "reward_continue"
       }
     ],
     "after_lose": [
-      {
-        "log": "失败 → 立刻继续（快链，不 sleep）"
-      },
       {
         "tap": "reward_continue"
       }
@@ -903,17 +943,15 @@
       {
         "tap_anchor": "popup_close",
         "optional": true
-      },
-      {
-        "sleep": 600
       }
     ],
     "summary_continue": [
       {
-        "tap": "summary_continue"
-      },
-      {
-        "sleep": 1600
+        "tap_when": [
+          "summary_continue",
+          "summary",
+          10
+        ]
       }
     ],
     "back_to_arena": [
@@ -921,41 +959,84 @@
         "tap": "back_to_arena"
       },
       {
-        "sleep": 1800
+        "wait": {
+          "anchor": "arena_list_tabs",
+          "timeout": 8,
+          "poll": 0.25,
+          "fatal": false
+        }
       }
     ],
     "lineup_continue": [
       {
-        "tap": "lineup_continue"
+        "class_swap": true
       },
       {
-        "sleep": 2000
+        "tap_when": [
+          "lineup_continue",
+          "lineup",
+          6
+        ]
+      },
+      {
+        "wait": {
+          "anchor": "loading_splash",
+          "timeout": 6,
+          "poll": 0.25,
+          "fatal": false
+        }
       }
     ],
     "pick_arena": [
       {
-        "log": "竞技场列表 → 优先选 456 星场（找色判星级）"
-      },
-      {
         "tap_best_arena": true
-      },
-      {
-        "sleep": 2600
       },
       {
         "wait": {
           "anchor": "champ_select_btn",
           "timeout": 8,
+          "poll": 0.25,
           "fatal": false
         }
       }
     ],
     "reward_continue": [
       {
-        "tap": "reward_continue"
+        "tap_when": [
+          "reward_continue",
+          "reward_bar",
+          10
+        ]
+      }
+    ],
+    "series_achieve_claim": [
+      {
+        "repeat": {
+          "n": 5,
+          "steps": [
+            {
+              "if": {
+                "anchor": "claim_btn_achieve",
+                "then": [
+                  {
+                    "tap_anchor": "claim_btn_achieve"
+                  },
+                  {
+                    "sleep": 350
+                  }
+                ],
+                "else": []
+              }
+            }
+          ]
+        }
       },
       {
-        "sleep": 1600
+        "tap_when": [
+          "back_to_arena",
+          "series_achieve",
+          8
+        ]
       }
     ]
   },
@@ -970,7 +1051,7 @@
     "VICTORY": "after_win",
     "DEFEAT": "after_lose",
     "SUMMARY": "summary_continue",
-    "SERIES_ACHIEVE": "back_to_arena",
+    "SERIES_ACHIEVE": "series_achieve_claim",
     "LINEUP": "lineup_continue",
     "REWARD": "reward_continue"
   },
@@ -1126,5 +1207,39 @@
       "calibrated": false,
       "note": "待标定：在英雄卡系别图标位置取色（编辑队伍页/系列赛页各标一次）"
     }
+  },
+  "spend_guard": {
+    "enabled": true,
+    "forbidden_anchors": [
+      "btn_reroll_opponent",
+      "gem_icon",
+      "units_icon",
+      "btn_buy",
+      "btn_speedup",
+      "btn_revive",
+      "btn_use_units",
+      "btn_refill",
+      "btn_confirm_spend"
+    ],
+    "hard_block": [],
+    "margin": 0.02,
+    "on_hit": "back",
+    "note": "红线：宝石/星币相关按钮一律不点（点位级）；选择对手页只点『继续』"
+  },
+  "lineup_slots": {
+    "rows_y": [
+      0.3,
+      0.545,
+      0.78
+    ],
+    "our_arrow_x": 0.445,
+    "enemy_arrow_x": 0.602,
+    "our_portrait_x": 0.33,
+    "enemy_portrait_x": 0.7,
+    "note": "换人 = 点第一个槽位头像 → 点第二个槽位头像（两段 tap）"
+  },
+  "arena_priority": {
+    "prefer": "4567",
+    "fallback": "most_green"
   }
 }

@@ -1,21 +1,21 @@
 {
     "schema":  "zhuanan-ota/2",
     "channel":  "stable",
-    "released_at":  "2026-12-06T18:17:38+08:00",
+    "released_at":  "2026-12-06T23:11:05+08:00",
     "game_version":  "MCOC 52.x",
-    "announce":  "Android OTA：anchors.zip + ui.json；修 autocrlf 字节一致",
+    "announce":  "新增 ko_overlay/btn_skip/arrow_up/arrow_down/claim_btn_achieve/btn_reroll_opponent/gem_icon 锚点；战斗节奏 120ms/18刀；SP3 优先；星币点位级拦截",
     "assets":  {
                    "ui":  {
-                              "version":  "20261206.3",
+                              "version":  "20261206.4",
                               "path":  "ota/ui.json",
-                              "sha256":  "418a7a960f38d393781c0cbd104ca0d6156a9082525257d678b2444e36f379ce"
+                              "sha256":  "ca0cf6c72b972324422bdf2f1c0c9257bbec1e3453acde225c9d15b91ab19ed1"
                           },
                    "anchors":  {
-                                   "version":  "20261206.3",
+                                   "version":  "20261206.4",
                                    "path":  "ota/anchors.zip",
-                                   "sha256":  "f50c076395ede33c14437bba3a9bd83a87193357293b86e0884d137bee19f559",
-                                   "size":  1005037,
-                                   "dirsha256":  "02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f",
+                                   "sha256":  "d3b69ec9f1be806a18c1f799da2cc9abeb0d24d36ff5d91c3467784ce12802a4",
+                                   "size":  1524787,
+                                   "dirsha256":  "38b0e58527f6b9f04a4816150432e7a06b91914593aa221d53fcddb65357eb8b",
                                    "files":  [
                                                  {
                                                      "name":  "arena_entry.png",
@@ -36,10 +36,52 @@
                                                      "size":  25605
                                                  },
                                                  {
+                                                     "name":  "arrow_down.png",
+                                                     "path":  "ota/anchors/arrow_down.png",
+                                                     "sha256":  "52b09940ef50618a374bc8802a63937d5b4fd0a0e2038b69ab1ded33aa524bf8",
+                                                     "size":  8365
+                                                 },
+                                                 {
+                                                     "name":  "arrow_up.png",
+                                                     "path":  "ota/anchors/arrow_up.png",
+                                                     "sha256":  "eb4fb4166b9e5bdf076d4f508791b85d81228614b3e525054a82ef8632045400",
+                                                     "size":  8238
+                                                 },
+                                                 {
+                                                     "name":  "btn_continue_series.png",
+                                                     "path":  "ota/anchors/btn_continue_series.png",
+                                                     "sha256":  "464725101e4bb1acaeba81f4ded8c06f20a4ecc64cff910dfb79345c42b7e1fc",
+                                                     "size":  67894
+                                                 },
+                                                 {
+                                                     "name":  "btn_reroll_opponent.png",
+                                                     "path":  "ota/anchors/btn_reroll_opponent.png",
+                                                     "sha256":  "88c26eab0ba415ac547c51ee2ae2a9ab8706acba4f84d6e679b4ac4d37096321",
+                                                     "size":  85812
+                                                 },
+                                                 {
+                                                     "name":  "btn_skip.png",
+                                                     "path":  "ota/anchors/btn_skip.png",
+                                                     "sha256":  "4a902b1fb1e9f3876aa06a864b73aa59e52ce2bee2a848d2c74f8ef3b20edbed",
+                                                     "size":  7347
+                                                 },
+                                                 {
                                                      "name":  "champ_select_btn.png",
                                                      "path":  "ota/anchors/champ_select_btn.png",
                                                      "sha256":  "0cf10837c3d905e6edb076dbea65f1063ba1b8a455bfd7df85f038de39632815",
                                                      "size":  25040
+                                                 },
+                                                 {
+                                                     "name":  "claim_btn.png",
+                                                     "path":  "ota/anchors/claim_btn.png",
+                                                     "sha256":  "78da627d20a59fb8e2219e5c3bd5c5aed0ed672eb7203e670479713e8a5d85f4",
+                                                     "size":  20184
+                                                 },
+                                                 {
+                                                     "name":  "claim_btn_achieve.png",
+                                                     "path":  "ota/anchors/claim_btn_achieve.png",
+                                                     "sha256":  "ab8aadb343edf90da28502f18a811a36c9edf127421f0785755b3e0528bf122b",
+                                                     "size":  38840
                                                  },
                                                  {
                                                      "name":  "defeat.png",
@@ -60,6 +102,12 @@
                                                      "size":  40515
                                                  },
                                                  {
+                                                     "name":  "gem_icon.png",
+                                                     "path":  "ota/anchors/gem_icon.png",
+                                                     "sha256":  "42d18d37362d12102abea8e7ec60529eab32e82ffad9ed1ba515fb29249d4c20",
+                                                     "size":  10416
+                                                 },
+                                                 {
                                                      "name":  "home_tab_fight.png",
                                                      "path":  "ota/anchors/home_tab_fight.png",
                                                      "sha256":  "ee201ec23523d0195ef925abafb421cbf664b587dc6e8f5660cad27529a95a63",
@@ -72,10 +120,22 @@
                                                      "size":  16341
                                                  },
                                                  {
+                                                     "name":  "ko_overlay.png",
+                                                     "path":  "ota/anchors/ko_overlay.png",
+                                                     "sha256":  "afced026949d03cfa9bd0c2cc1782a42f30fb6581c7082ad5e85aa093d941e58",
+                                                     "size":  135908
+                                                 },
+                                                 {
                                                      "name":  "lineup.png",
                                                      "path":  "ota/anchors/lineup.png",
                                                      "sha256":  "24baf88c4ce1e25468510d6f939a6c0a70b88cf015fc1c4de6f85aa4b0e94559",
                                                      "size":  32599
+                                                 },
+                                                 {
+                                                     "name":  "loading_next.png",
+                                                     "path":  "ota/anchors/loading_next.png",
+                                                     "sha256":  "616334e1e4cadf1638dfafc162be2dc7994bb5e6bf84f3bdc8a876c0e9183b97",
+                                                     "size":  135476
                                                  },
                                                  {
                                                      "name":  "loading_splash.png",
@@ -119,14 +179,13 @@
     "app":  {
                 "min_client":  "1.0.0",
                 "latest_client":  "1.0.0",
-                "notes":  "Android OTA：anchors.zip + ui.json；修 autocrlf 字节一致"
+                "notes":  "新增 ko_overlay/btn_skip/arrow_up/arrow_down/claim_btn_achieve/btn_reroll_opponent/gem_icon 锚点；战斗节奏 120ms/18刀；SP3 优先；星币点位级拦截"
             },
     "publish":  {
                     "targets":  [
-                                    "github",
-                                    "gitee"
+                                    "github"
                                 ],
                     "by":  "publish_ota.ps1",
-                    "version":  "20261206.3"
+                    "version":  "20261206.4"
                 }
 }
