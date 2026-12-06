@@ -1,0 +1,1036 @@
+{
+  "version": 2,
+  "note": "MCOC 竞技场挂机 UI 图谱 v2：锚点全部来自 2026-12-06 真机帧（logs/frames/live12~25），路径已实测走通到「系列赛-选择对手」。fight_hud/victory/defeat 三个锚点还缺（那一局被外部 force-stop 打断），runner 会继续拒绝实操。",
+  "resolution": [
+    2608,
+    1200
+  ],
+  "calibrated": true,
+  "calibration_missing": [],
+  "anchors": {
+    "home_tab_fight": {
+      "file": "home_tab_fight.png",
+      "roi": [
+        0.28,
+        0.02,
+        0.15,
+        0.17
+      ],
+      "thr": 0.85,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live12_home.png",
+      "note": "主页『战斗!』页签；真机 0.949，11-29 存档帧 0.897（跨版本也稳）"
+    },
+    "home_tab_main": {
+      "file": "home_tab_main.png",
+      "roi": [
+        0.24,
+        0.02,
+        0.14,
+        0.17
+      ],
+      "thr": 0.85,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live12_home.png",
+      "note": "主页『主页』页签；真机 0.973，存档帧 0.904"
+    },
+    "arena_menu_title": {
+      "file": "arena_menu_title.png",
+      "roi": [
+        0.4,
+        0.05,
+        0.2,
+        0.14
+      ],
+      "thr": 0.82,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live13_fight_hub.png",
+      "note": "战斗!页标题（卡片横向列表顶部）"
+    },
+    "arena_entry": {
+      "file": "arena_entry.png",
+      "roi": [
+        0.0,
+        0.3,
+        1.0,
+        0.55
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live14_hub_scroll1.png",
+      "note": "战斗页『多元宇宙竞技场』卡片缩略图；卡片随滑动左右移动，ROI 放宽到横条，用 tap_anchor 点它中心"
+    },
+    "arena_list_tabs": {
+      "file": "arena_list_tabs.png",
+      "roi": [
+        0.2,
+        0.04,
+        0.6,
+        0.14
+      ],
+      "thr": 0.82,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live15_arena.png",
+      "note": "竞技场页顶部两个页签『多元宇宙竞技场 / 已结束竞技场』"
+    },
+    "champ_select_btn": {
+      "file": "champ_select_btn.png",
+      "roi": [
+        0.0,
+        0.78,
+        0.24,
+        0.2
+      ],
+      "thr": 0.76,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live20_team_clean.png",
+      "note": "编辑队伍页左下『寻找对手』按钮（不同竞技场按钮样式略有差异，实测 0.80，阈值取 0.76）"
+    },
+    "series_header": {
+      "file": "series_header.png",
+      "roi": [
+        0.3,
+        0.02,
+        0.4,
+        0.16
+      ],
+      "thr": 0.82,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live21_match.png",
+      "note": "系列赛-选择对手 标题 + VS"
+    },
+    "loading_splash": {
+      "file": "loading_splash.png",
+      "roi": [
+        0.2,
+        0.15,
+        0.6,
+        0.6
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "live25_cont.png",
+      "note": "战斗加载闪屏（漫威:超级争霸战 油画）"
+    },
+    "fight_hud": {
+      "file": "fight_hud.png",
+      "roi": [
+        0.4,
+        0.01,
+        0.22,
+        0.14
+      ],
+      "thr": 0.7,
+      "scale": 4,
+      "calibrated": true,
+      "src": "hud08.png",
+      "note": "战斗内顶部中间暂停按钮（II）——非战斗页不出现"
+    },
+    "victory": {
+      "file": "victory.png",
+      "roi": [
+        0.15,
+        0.27,
+        0.35,
+        0.12
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "real_result_WIN_122622.png",
+      "note": "结算页我方血条（满血段）。胜负判定用亮度比较，见 combat.py"
+    },
+    "defeat": {
+      "file": "defeat.png",
+      "roi": [
+        0.28,
+        0.82,
+        0.45,
+        0.16
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "cf19.png",
+      "note": "对局统计结算页底部按钮条（查看匹配/继续）——胜/负都会出现，胜负需另辨"
+    },
+    "popup_close": {
+      "file": "popup_close.png",
+      "roi": null,
+      "thr": 0.82,
+      "scale": 4,
+      "calibrated": false,
+      "note": "待补：通用弹窗 X（日历/活动弹窗的 X 位置不统一，逐个录更稳）"
+    },
+    "summary": {
+      "file": "summary.png",
+      "roi": [
+        0.33,
+        0.85,
+        0.35,
+        0.15
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "now4.png",
+      "note": "系列赛总结算页底部『继续』（3v3 系列，和单场统计页 defeat 不同）"
+    },
+    "series_achieve": {
+      "file": "series_achieve.png",
+      "roi": [
+        0.55,
+        0.85,
+        0.3,
+        0.15
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "now6.png",
+      "note": "系列赛结算后『成就』页的『返回竞技场』按钮"
+    },
+    "lineup": {
+      "file": "lineup.png",
+      "roi": [
+        0.24,
+        0.04,
+        0.55,
+        0.14
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "adv_105600_50_unknown1.png",
+      "note": "『系列赛 - 阵容』对阵页（选完对手后的 B/P 预览，底部右侧继续）"
+    },
+    "reward_bar": {
+      "file": "reward_bar.png",
+      "roi": [
+        0.3,
+        0.84,
+        0.45,
+        0.15
+      ],
+      "thr": 0.8,
+      "scale": 4,
+      "calibrated": true,
+      "src": "stuck_now.png",
+      "note": "单场战斗结果/奖励页底部按钮条（查看匹配/继续）"
+    },
+    "fight_strip": {
+      "file": "fight_strip.png",
+      "roi": [
+        0.55,
+        0.82,
+        0.4,
+        0.16
+      ],
+      "thr": 0.75,
+      "scale": 4,
+      "calibrated": true,
+      "src": "last.png",
+      "note": "战斗 HUD 右下攻击条；与 fight_hud(顶部暂停键) 互为备份——暂停键会变绿导致 0.43 失效"
+    }
+  },
+  "states": {
+    "HOME": {
+      "anchors": [
+        "home_tab_fight",
+        "home_tab_main"
+      ],
+      "min": 2
+    },
+    "ARENA_MENU": {
+      "anchors": [
+        "arena_menu_title"
+      ],
+      "min": 1
+    },
+    "ARENA_LIST": {
+      "anchors": [
+        "arena_list_tabs"
+      ],
+      "min": 1
+    },
+    "CHAMP_SELECT": {
+      "anchors": [
+        "champ_select_btn"
+      ],
+      "min": 1
+    },
+    "SERIES": {
+      "anchors": [
+        "series_header"
+      ],
+      "min": 1
+    },
+    "LINEUP": {
+      "anchors": [
+        "lineup"
+      ],
+      "min": 1
+    },
+    "LOADING": {
+      "anchors": [
+        "loading_splash"
+      ],
+      "min": 1
+    },
+    "FIGHT": {
+      "anchors": [
+        "fight_hud",
+        "fight_strip"
+      ],
+      "min": 1
+    },
+    "REWARD": {
+      "anchors": [
+        "reward_bar"
+      ],
+      "min": 1
+    },
+    "SUMMARY": {
+      "anchors": [
+        "summary"
+      ],
+      "min": 1
+    },
+    "VICTORY": {
+      "anchors": [
+        "victory"
+      ],
+      "min": 1
+    },
+    "DEFEAT": {
+      "anchors": [
+        "defeat"
+      ],
+      "min": 1
+    },
+    "SERIES_ACHIEVE": {
+      "anchors": [
+        "series_achieve"
+      ],
+      "min": 1
+    },
+    "POPUP": {
+      "anchors": [
+        "popup_close"
+      ],
+      "min": 1
+    }
+  },
+  "points": {
+    "tab_fight": [
+      0.357,
+      0.145
+    ],
+    "tab_home": [
+      0.292,
+      0.145
+    ],
+    "arena_join_1": [
+      0.155,
+      0.845
+    ],
+    "arena_join_2": [
+      0.497,
+      0.845
+    ],
+    "arena_join_3": [
+      0.855,
+      0.845
+    ],
+    "arena_card_1": [
+      0.155,
+      0.845
+    ],
+    "arena_card_2": [
+      0.497,
+      0.845
+    ],
+    "arena_card_3": [
+      0.855,
+      0.845
+    ],
+    "find_match": [
+      0.083,
+      0.9
+    ],
+    "opponent_1": [
+      0.655,
+      0.27
+    ],
+    "opponent_2": [
+      0.655,
+      0.5
+    ],
+    "opponent_3": [
+      0.655,
+      0.73
+    ],
+    "series_continue": [
+      0.9,
+      0.93
+    ],
+    "dailyclose": [
+      0.696,
+      0.135
+    ],
+    "team_dialog_close": [
+      0.615,
+      0.13
+    ],
+    "claim_btn": [
+      0.478,
+      0.548
+    ],
+    "chat_close": [
+      0.925,
+      0.032
+    ],
+    "continue_button": [
+      0.5,
+      0.94
+    ],
+    "summary_continue": [
+      0.5,
+      0.94
+    ],
+    "back_to_arena": [
+      0.72,
+      0.93
+    ],
+    "lineup_continue": [
+      0.9,
+      0.93
+    ],
+    "reward_continue": [
+      0.555,
+      0.925
+    ]
+  },
+  "combat": {
+    "calibrated": true,
+    "attack": [
+      0.45,
+      0.55
+    ],
+    "tap_ms": 70,
+    "tap_gap_ms": 110,
+    "hits_per_combo": 12,
+    "dodge": {
+      "from": [
+        0.55,
+        0.55
+      ],
+      "to": [
+        0.25,
+        0.55
+      ],
+      "ms": 380,
+      "pause_ms": 150
+    },
+    "special_buttons": {
+      "sp1": [
+        0.119,
+        0.858
+      ],
+      "sp2": [
+        0.119,
+        0.789
+      ],
+      "sp3": [
+        0.119,
+        0.72
+      ]
+    },
+    "special_ready_rgb": [
+      220,
+      60,
+      60
+    ],
+    "special_ready_tol": 70,
+    "check_state_every_ms": 1400,
+    "max_seconds": 220,
+    "damage_probe_note": "攻击点从 (0.60,0.62) 改为 (0.78,0.55)：第一次真机实测在 0.60 左中位置点击 0 伤害（结算显示 有效攻击 0、受到攻击 104）",
+    "attack_mode": "input_swipe",
+    "attack_swipe_to": [
+      0.75,
+      0.55
+    ],
+    "attack_swipe_ms": 120,
+    "probe_20261206": {
+      "tap_enemy_body": 0.019,
+      "tap_midright": -0.012,
+      "swipe_mid_hit": -0.094,
+      "swipe_long": -0.019,
+      "sp1_btn": -0.106,
+      "sp3_btn": -0.12,
+      "note": "敌方HP条填充比例变化，负数=掉血；结论：tap 无效，swipe 与 SP 按钮有效"
+    },
+    "attack_input": "device_loop",
+    "combo_script": [
+      {
+        "swipe": [
+          [
+            0.35,
+            0.55
+          ],
+          [
+            0.55,
+            0.55
+          ],
+          140
+        ]
+      },
+      {
+        "sleep": 120
+      },
+      {
+        "swipe": [
+          [
+            0.45,
+            0.55
+          ],
+          [
+            0.75,
+            0.55
+          ],
+          120
+        ]
+      },
+      {
+        "sleep": 250
+      },
+      {
+        "swipe": [
+          [
+            0.45,
+            0.55
+          ],
+          [
+            0.75,
+            0.55
+          ],
+          120
+        ]
+      },
+      {
+        "sleep": 250
+      },
+      {
+        "swipe": [
+          [
+            0.45,
+            0.55
+          ],
+          [
+            0.75,
+            0.55
+          ],
+          120
+        ]
+      },
+      {
+        "sleep": 300
+      },
+      {
+        "swipe": [
+          [
+            0.55,
+            0.55
+          ],
+          [
+            0.25,
+            0.55
+          ],
+          380
+        ]
+      },
+      {
+        "sleep": 200
+      }
+    ],
+    "sp_cycle": [
+      "sp1",
+      "sp2"
+    ],
+    "sp_every_combos": 1,
+    "check_every_combos": 2,
+    "forward": {
+      "from": [
+        0.3,
+        0.55
+      ],
+      "to": [
+        0.6,
+        0.55
+      ],
+      "ms": 140
+    },
+    "dodge_every_combo": 0,
+    "combo_hit_gap_ms": 250,
+    "combo_tail_ms": 200,
+    "burst_seconds": 20,
+    "no_move": true,
+    "attack_interval_ms": 200,
+    "escalate_after_s": 60,
+    "hits_per_burst": 16,
+    "burst_step_every": 3,
+    "burst_step": [
+      0.45,
+      0.55,
+      0.52,
+      0.55,
+      120
+    ],
+    "no_block": true,
+    "sp_every_bursts": 2,
+    "burst_len_s": 12,
+    "fight_target_s": 60,
+    "escalate_at_s": 30,
+    "escalate_to": {
+      "attack_interval_ms": 160,
+      "sp_every_bursts": 1
+    },
+    "rhythm": [
+      {
+        "press": [
+          0.5,
+          0.55,
+          100
+        ],
+        "gap": 110
+      },
+      {
+        "press": [
+          0.5,
+          0.55,
+          100
+        ],
+        "gap": 110
+      },
+      {
+        "press": [
+          0.5,
+          0.55,
+          100
+        ],
+        "gap": 110
+      },
+      {
+        "press": [
+          0.5,
+          0.55,
+          400
+        ],
+        "gap": 130
+      },
+      {
+        "swipe": [
+          [
+            0.45,
+            0.55
+          ],
+          [
+            0.52,
+            0.55
+          ],
+          120
+        ],
+        "gap": 90
+      },
+      {
+        "press": [
+          0.5,
+          0.55,
+          100
+        ],
+        "gap": 110
+      },
+      {
+        "press": [
+          0.5,
+          0.55,
+          400
+        ],
+        "gap": 130
+      },
+      {
+        "swipe": [
+          [
+            0.45,
+            0.55
+          ],
+          [
+            0.52,
+            0.55
+          ],
+          120
+        ],
+        "gap": 90
+      },
+      {
+        "press": [
+          0.5,
+          0.55,
+          100
+        ],
+        "gap": 110
+      },
+      {
+        "press": [
+          0.5,
+          0.55,
+          400
+        ],
+        "gap": 130
+      },
+      {
+        "swipe": [
+          [
+            0.45,
+            0.55
+          ],
+          [
+            0.52,
+            0.55
+          ],
+          120
+        ],
+        "gap": 90
+      }
+    ],
+    "sp_first_at_s": 6,
+    "fast_chain": true
+  },
+  "flows": {
+    "home_to_menu": [
+      {
+        "log": "主页 → 战斗!页签"
+      },
+      {
+        "tap": "tab_fight"
+      },
+      {
+        "sleep": 1700
+      },
+      {
+        "wait": {
+          "anchor": "arena_menu_title",
+          "timeout": 6,
+          "fatal": false
+        }
+      }
+    ],
+    "menu_to_list": [
+      {
+        "log": "战斗页 → 滑到『多元宇宙竞技场』卡片（位置会变，先按锚点判定）"
+      },
+      {
+        "if": {
+          "anchor": "arena_entry",
+          "then": [],
+          "else": [
+            {
+              "swipe": {
+                "from": [
+                  0.78,
+                  0.45
+                ],
+                "to": [
+                  0.18,
+                  0.45
+                ],
+                "ms": 260,
+                "steps": 8
+              }
+            },
+            {
+              "sleep": 1000
+            },
+            {
+              "if": {
+                "anchor": "arena_entry",
+                "then": [],
+                "else": [
+                  {
+                    "swipe": {
+                      "from": [
+                        0.78,
+                        0.45
+                      ],
+                      "to": [
+                        0.18,
+                        0.45
+                      ],
+                      "ms": 260,
+                      "steps": 8
+                    }
+                  },
+                  {
+                    "sleep": 1000
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "tap_anchor": "arena_entry"
+      },
+      {
+        "sleep": 2000
+      },
+      {
+        "wait": {
+          "anchor": "arena_list_tabs",
+          "timeout": 8,
+          "fatal": false
+        }
+      }
+    ],
+    "list_to_team": [
+      {
+        "log": "竞技场列表 → 按面板『主场』选卡片并参加"
+      },
+      {
+        "tap_arena": "main"
+      },
+      {
+        "sleep": 2600
+      },
+      {
+        "wait": {
+          "anchor": "champ_select_btn",
+          "timeout": 8,
+          "fatal": false
+        }
+      }
+    ],
+    "team_to_series": [
+      {
+        "log": "编辑队伍 → 寻找对手"
+      },
+      {
+        "tap": "find_match"
+      },
+      {
+        "sleep": 2800
+      },
+      {
+        "wait": {
+          "anchor": "series_header",
+          "timeout": 10,
+          "fatal": false
+        }
+      }
+    ],
+    "series_to_fight": [
+      {
+        "log": "选对手 → 继续 → 阵容页 → 再继续 → 等战斗"
+      },
+      {
+        "tap": "opponent_1"
+      },
+      {
+        "sleep": 1000
+      },
+      {
+        "tap": "series_continue"
+      },
+      {
+        "sleep": 2200
+      },
+      {
+        "tap": "series_continue"
+      },
+      {
+        "sleep": 1600
+      },
+      {
+        "wait": {
+          "anchor": "loading_splash",
+          "timeout": 20,
+          "fatal": false
+        }
+      },
+      {
+        "sleep": 6000
+      }
+    ],
+    "after_win": [
+      {
+        "log": "胜利 → 立刻继续（快链，不 sleep）"
+      },
+      {
+        "tap": "reward_continue"
+      }
+    ],
+    "after_lose": [
+      {
+        "log": "失败 → 立刻继续（快链，不 sleep）"
+      },
+      {
+        "tap": "reward_continue"
+      }
+    ],
+    "after_timeout": [
+      {
+        "log": "超时：不做破坏性动作，交给上层 recovery"
+      }
+    ],
+    "close_chat": [
+      {
+        "tap": "chat_close"
+      },
+      {
+        "sleep": 800
+      }
+    ],
+    "close_popup": [
+      {
+        "tap_anchor": "popup_close",
+        "optional": true
+      },
+      {
+        "sleep": 600
+      }
+    ],
+    "summary_continue": [
+      {
+        "tap": "summary_continue"
+      },
+      {
+        "sleep": 1600
+      }
+    ],
+    "back_to_arena": [
+      {
+        "tap": "back_to_arena"
+      },
+      {
+        "sleep": 1800
+      }
+    ],
+    "lineup_continue": [
+      {
+        "tap": "lineup_continue"
+      },
+      {
+        "sleep": 2000
+      }
+    ],
+    "pick_arena": [
+      {
+        "log": "竞技场列表 → 按面板『主场』选卡片并参加"
+      },
+      {
+        "tap_arena": "main"
+      },
+      {
+        "sleep": 2600
+      },
+      {
+        "wait": {
+          "anchor": "champ_select_btn",
+          "timeout": 8,
+          "fatal": false
+        }
+      }
+    ],
+    "reward_continue": [
+      {
+        "tap": "reward_continue"
+      },
+      {
+        "sleep": 1600
+      }
+    ]
+  },
+  "on_state": {
+    "HOME": "home_to_menu",
+    "ARENA_MENU": "menu_to_list",
+    "ARENA_LIST": "list_to_team",
+    "CHAMP_SELECT": "team_to_series",
+    "SERIES": "series_to_fight",
+    "LOADING": "",
+    "POPUP": "close_popup",
+    "VICTORY": "after_win",
+    "DEFEAT": "after_lose",
+    "SUMMARY": "summary_continue",
+    "SERIES_ACHIEVE": "back_to_arena",
+    "LINEUP": "lineup_continue",
+    "REWARD": "reward_continue"
+  },
+  "required_anchors": [
+    "home_tab_fight",
+    "home_tab_main",
+    "arena_menu_title",
+    "arena_entry",
+    "arena_list_tabs",
+    "champ_select_btn",
+    "series_header",
+    "loading_splash",
+    "fight_hud",
+    "defeat",
+    "summary",
+    "series_achieve",
+    "lineup",
+    "reward_bar",
+    "fight_strip"
+  ],
+  "fast_chain": true,
+  "arena_cards": [
+    {
+      "name": "召唤者试炼",
+      "stars_row": [
+        0.245,
+        0.41,
+        0.112,
+        0.028
+      ],
+      "join": [
+        0.155,
+        0.835
+      ]
+    },
+    {
+      "name": "争端始因",
+      "stars_row": [
+        0.615,
+        0.41,
+        0.112,
+        0.028
+      ],
+      "join": [
+        0.497,
+        0.835
+      ]
+    },
+    {
+      "name": "忘却之域",
+      "stars_row": [
+        0.883,
+        0.41,
+        0.112,
+        0.028
+      ],
+      "join": [
+        0.845,
+        0.835
+      ]
+    }
+  ]
+}
