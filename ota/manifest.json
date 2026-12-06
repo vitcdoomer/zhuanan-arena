@@ -1,7 +1,7 @@
 {
     "schema":  "zhuanan-ota/2",
     "channel":  "stable",
-    "released_at":  "2026-12-06T18:17:05+08:00",
+    "released_at":  "2026-12-06T18:17:27+08:00",
     "game_version":  "MCOC 52.x",
     "announce":  "Android OTA：anchors.zip + ui.json",
     "assets":  {
@@ -13,8 +13,8 @@
                    "anchors":  {
                                    "version":  "20261206.3",
                                    "path":  "ota/anchors.zip",
-                                   "sha256":  null,
-                                   "size":  0,
+                                   "sha256":  "f50c076395ede33c14437bba3a9bd83a87193357293b86e0884d137bee19f559",
+                                   "size":  1005037,
                                    "dirsha256":  "02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f",
                                    "files":  [
                                                  {

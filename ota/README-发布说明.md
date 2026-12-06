@@ -4,7 +4,7 @@
 |---|---|
 | 配置版本 | `20261206.3` |
 | 通道 | `stable` |
-| 发布时间 | 2026-12-06 18:17:05 |
+| 发布时间 | 2026-12-06 18:17:27 |
 | 游戏版本 | MCOC 52.x |
 | APK | latest=`1.0.0`  min=`1.0.0` |
 | 发布目标 | github, gitee |
@@ -22,9 +22,9 @@ Android OTA：anchors.zip + ui.json
 | 文件 | 大小 | sha256 |
 |---|---|---|
 | ota/ui.json | 22131 | `418a7a960f38d393781c0cbd104ca0d6156a9082525257d678b2444e36f379ce` |
-| ota/anchors.zip | 0 | `` |
+| ota/anchors.zip | 1005037 | `f50c076395ede33c14437bba3a9bd83a87193357293b86e0884d137bee19f559` |
 | ota/anchors/ 目录摘要 | 16 个文件 | `02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f` |
-| ota/manifest.json | 9247 | `5562aed81e9814c7209b36306eaaa0f1cf698e525c201246c56020604e17b386` |
+| ota/manifest.json | 9315 | `1955e0f2dc5b3fb6a35b00f4ec86276852cd6bf51748dd8e3fb436fab097709e` |
 
 ## 锚点文件明细
 
