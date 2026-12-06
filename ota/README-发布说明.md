@@ -1,26 +1,30 @@
-# OTA 发布说明
+# OTA 发布说明（Android）
 
 | 项 | 值 |
 |---|---|
-| 版本 | `20261206.2` |
+| 配置版本 | `20261206.3` |
 | 通道 | `stable` |
-| 发布时间 | 2026-12-06 18:03:41 |
+| 发布时间 | 2026-12-06 18:17:05 |
 | 游戏版本 | MCOC 52.x |
-| 客户端 | latest=`1.0.0`  min=`1.0.0` |
-| 发布目标 | github, oss |
+| APK | latest=`1.0.0`  min=`1.0.0` |
+| 发布目标 | github, gitee |
 
 ## 变更点
 
-冒烟测试版：修 autocrlf sha256；带客户端整包 + client_paths
+Android OTA：anchors.zip + ui.json
+
+## 客户端怎么装
+
+面板 → 高级 → 配置更新 → 检查更新 → 下载并安装（root 必需，写 `/data/local/tmp/mcoc_auto/`）→ 重启挂机生效。
 
 ## sha256 清单
 
 | 文件 | 大小 | sha256 |
 |---|---|---|
 | ota/ui.json | 22131 | `418a7a960f38d393781c0cbd104ca0d6156a9082525257d678b2444e36f379ce` |
-| ota/anchors/ (目录摘要) | 16 个文件 | `02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f` |
-| ota/manifest.json | 8333 | `3c1d21a9d363d09117b3991a6e6149294791dd88f00715bc53c9b7026cff25ba` |
-| ota/dist/zhuanan-client-20261206.2.zip | 39062117 | `0db1cc495f71b53b4108b7a6371f4aad16f850a4c7e6c3b1454d492de7078423` |
+| ota/anchors.zip | 0 | `` |
+| ota/anchors/ 目录摘要 | 16 个文件 | `02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f` |
+| ota/manifest.json | 9247 | `5562aed81e9814c7209b36306eaaa0f1cf698e525c201246c56020604e17b386` |
 
 ## 锚点文件明细
 
@@ -42,18 +46,3 @@
 | series_header.png | 40831 | `5b18db84d9ab0ab6331161d48e05d7053830d76de1e05ea35883c6d8ebb0b816` |
 | summary.png | 26430 | `979195059655a81886e25add00ddf30ffc12becec521313d266a53410083741c` |
 | victory.png | 12595 | `69651eb054c3b5d572855b292bfb57e2ed1fc717d3443581074e70c061099803` |
-
-## 下载地址
-
-- https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip
-- https://ghfast.top/https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip
-
-## 客户端使用
-
-1. 下载 `zhuanan-client-20261206.2.zip`，解压到任意目录
-2. 双击 `zhuanan-client.exe`（不需要装 Python）
-3. 『设备』页填模拟器 adb 地址（如 `127.0.0.1:5555`）→ connect → 一键连通性自检
-4. 『更新』页点『探测全部源』→『检查更新』
-
-> 私有库注意：`raw.githubusercontent.com` 对匿名请求 404。要分发给别人必须同时推 gitee 或 OSS，
-> 否则其他人只能自带 token 走 github-api 源。
