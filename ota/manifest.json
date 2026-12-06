@@ -1,17 +1,17 @@
 {
     "schema":  "zhuanan-ota/2",
     "channel":  "stable",
-    "released_at":  "2026-12-06T17:56:01+08:00",
+    "released_at":  "2026-12-06T17:59:54+08:00",
     "game_version":  "MCOC 52.x",
-    "announce":  "首次发布：17个锚点 + ui.json",
+    "announce":  "冒烟测试版：修 autocrlf 导致的 sha256 不一致；带客户端整包",
     "assets":  {
                    "ui":  {
-                              "version":  "20261206.1",
+                              "version":  "20261206.2",
                               "path":  "ota/ui.json",
-                              "sha256":  "0bb0082ae86c41cc033d17244bd26186fa5919ab63a4e1b302d92cf7b2f52bad"
+                              "sha256":  "418a7a960f38d393781c0cbd104ca0d6156a9082525257d678b2444e36f379ce"
                           },
                    "anchors":  {
-                                   "version":  "20261206.1",
+                                   "version":  "20261206.2",
                                    "path":  "ota/anchors",
                                    "sha256":  "02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f",
                                    "files":  [
@@ -101,18 +101,19 @@
     "app":  {
                 "min_client":  "1.0.0",
                 "latest_client":  "1.0.0",
-                "client_sha256":  "",
+                "client_sha256":  "0db1cc495f71b53b4108b7a6371f4aad16f850a4c7e6c3b1454d492de7078423",
                 "client_urls":  [
-                                    "https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.1.zip",
-                                    "https://ghfast.top/https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.1.zip"
+                                    "https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip",
+                                    "https://ghfast.top/https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip"
                                 ],
-                "notes":  "首次发布：17个锚点 + ui.json"
+                "notes":  "冒烟测试版：修 autocrlf 导致的 sha256 不一致；带客户端整包"
             },
     "publish":  {
                     "targets":  [
-                                    "github"
+                                    "github",
+                                    "oss"
                                 ],
                     "by":  "publish_ota.ps1",
-                    "version":  "20261206.1"
+                    "version":  "20261206.2"
                 }
 }

@@ -2,24 +2,25 @@
 
 | 项 | 值 |
 |---|---|
-| 版本 | `20261206.1` |
+| 版本 | `20261206.2` |
 | 通道 | `stable` |
-| 发布时间 | 2026-12-06 17:56:01 |
+| 发布时间 | 2026-12-06 17:59:54 |
 | 游戏版本 | MCOC 52.x |
 | 客户端 | latest=`1.0.0`  min=`1.0.0` |
-| 发布目标 | github |
+| 发布目标 | github, oss |
 
 ## 变更点
 
-首次发布：17个锚点 + ui.json
+冒烟测试版：修 autocrlf 导致的 sha256 不一致；带客户端整包
 
 ## sha256 清单
 
 | 文件 | 大小 | sha256 |
 |---|---|---|
-| ota/ui.json | 20188 | `0bb0082ae86c41cc033d17244bd26186fa5919ab63a4e1b302d92cf7b2f52bad` |
+| ota/ui.json | 22131 | `418a7a960f38d393781c0cbd104ca0d6156a9082525257d678b2444e36f379ce` |
 | ota/anchors/ (目录摘要) | 16 个文件 | `02075e32ac585a6eb1c62ca7e13eb9ef4cf7a83ddabb76e7b52432a3a47b571f` |
-| ota/manifest.json | 7999 | `62ef63d60c6b0985c3c5ca51e04c90bd01c42e5bf4ede36b5512535c4d4b5bcb` |
+| ota/manifest.json | 8191 | `c2d6e12f83355c4b29bd19bead914771ea8feb135271ad6988c0782e53659346` |
+| ota/dist/zhuanan-client-20261206.2.zip | 39062117 | `0db1cc495f71b53b4108b7a6371f4aad16f850a4c7e6c3b1454d492de7078423` |
 
 ## 锚点文件明细
 
@@ -44,12 +45,12 @@
 
 ## 下载地址
 
-- https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.1.zip
-- https://ghfast.top/https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.1.zip
+- https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip
+- https://ghfast.top/https://raw.githubusercontent.com/vitcdoomer/zhuanan-arena/main/ota/dist/zhuanan-client-20261206.2.zip
 
 ## 客户端使用
 
-1. 下载 `zhuanan-client-20261206.1.zip`，解压到任意目录
+1. 下载 `zhuanan-client-20261206.2.zip`，解压到任意目录
 2. 双击 `zhuanan-client.exe`（不需要装 Python）
 3. 『设备』页填模拟器 adb 地址（如 `127.0.0.1:5555`）→ connect → 一键连通性自检
 4. 『更新』页点『探测全部源』→『检查更新』

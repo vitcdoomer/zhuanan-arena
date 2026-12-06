@@ -1,0 +1,6 @@
+# OTA 载荷要求字节级一致，禁止 git 做任何换行/文本转换
+* -text
+*.png binary
+*.zip binary
+*.json -text
+*.md -text
